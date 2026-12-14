@@ -12,6 +12,12 @@ FEL mode.
 > data was lost — unlike a normal bootloader unlock, which factory-wipes.
 > Slot B and the stock vbmeta were never touched.
 
+> **Do it yourself:** [TUTORIAL.md](TUTORIAL.md) is the numbered,
+> follow-along version of this write-up — every command, every check,
+> every stop condition, in execution order. The scripts it uses
+> (FEL dump/write tools, the Secure Storage inspector, and the unlock
+> image builder) are in [tools/](tools/).
+
 ---
 
 ## 1. The device
